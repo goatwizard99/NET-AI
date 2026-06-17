@@ -1,0 +1,21 @@
+@page "/"
+
+<PageTitle>Hello Mutha</PageTitle>
+
+<section class="hero">
+    <h1>Hello Mutha</h1>
+
+    <div class="counter-card">
+        <p role="status">Current count: @currentCount</p>
+        <button class="btn-primary" @onclick="IncrementCount">Click me</button>
+    </div>
+</section>
+
+@code {
+    private int currentCount;
+
+    private void IncrementCount()
+    {
+        currentCount += 3;
+    }
+}
